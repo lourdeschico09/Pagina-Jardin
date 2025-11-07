@@ -1,0 +1,494 @@
+/* --- Variables y Estilos Globales --- */
+:root {
+    --primary-color: #007bff; /* Azul vibrante */
+    --secondary-color: #6c757d; /* Gris neutro */
+    --background-color: #f8f9fa; /* Fondo muy claro */
+    --card-bg-color: #ffffff; /* Blanco */
+    --text-color: #343a40; /* Texto oscuro */
+    --heading-color: #0056b3; /* Azul más oscuro para títulos */
+    --border-color: #dee2e6;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --font-family: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    margin: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3, h4 {
+    color: var(--heading-color);
+    font-weight: 600;
+}
+
+h2 {
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    width: 32px;
+    height: 32px;
+    margin-right: 15px;
+    filter: invert(25%) sepia(98%) saturate(2551%) hue-rotate(204deg) brightness(94%) contrast(101%);
+}
+
+
+/* --- Header y Navegación --- */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px var(--shadow-color);
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+header .subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+header nav {
+    margin-top: 15px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+    transition: opacity 0.3s ease;
+}
+
+header nav a:hover {
+    opacity: 0.8;
+}
+
+/* --- Secciones Principales --- */
+main > section, aside {
+    padding: 40px 0;
+    margin-bottom: 20px;
+}
+
+/* --- Filtros "Mi Brújula" --- */
+.filters {
+    background-color: var(--card-bg-color);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.filter-group h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.filter-group label {
+    display: inline-block;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+/* --- Feed de Contenido y Tarjetas (Cards) --- */
+.content-feed {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px var(--shadow-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card h4 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+/* --- Módulos de Aprendizaje --- */
+.modules-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.module-card {
+    background-color: #e9f5ff;
+    border-left: 5px solid var(--primary-color);
+    padding: 20px;
+    border-radius: 0 8px 8px 0;
+}
+
+.module-card h3 {
+    margin-top: 0;
+}
+
+.module-card ul {
+    padding-left: 20px;
+    color: #555;
+}
+
+/* --- Caja de Herramientas --- */
+aside {
+    background-color: #fef9e7;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #f1c40f;
+}
+
+.toolbox-list {
+    list-style: none;
+    padding: 0;
+}
+
+.toolbox-list li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: var(--heading-color);
+    font-weight: 600;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.toolbox-list li a:hover {
+    background-color: #f1c40f;
+    color: white;
+}
+
+/* --- Comunidad y Botones --- */
+#comunidad {
+    text-align: center;
+}
+
+.cta-button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--heading-color);
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* --- Estilos de la Ventana Modal --- */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.modal-overlay.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    transform: scale(1);
+    transition: transform 0.3s ease;
+}
+
+.modal-overlay.hidden .modal-content {
+    transform: scale(0.9);
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #888;
+}
+
+#modal-title {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Estilos para contenido dentro del modal */
+.resource-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.resource-item:last-child {
+    border-bottom: none;
+}
+
+.download-button {
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.download-button:hover {
+    background-color: var(--heading-color);
+}
+
+.modal-content input[type="text"], .modal-content textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+.modal-content .lsa-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 15px;
+    text-align: center;
+}
+
+.lsa-item img {
+    width: 100%;
+    height: 100px;
+    background-color: #eee;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+/* --- fyq --- */
+
+*{box-sizing:border-box}
+
+.qa-header{display:flex;gap:16px;align-items:center}
+
+.qa-badge{
+width:56px;
+height:56px;
+border-radius:12px;
+background:linear-gradient(135deg,var(--celeste-1),var(--celeste-2));
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-weight:700;
+font-size:20px;
+flex:0 0 56px
+}
+
+h2{margin:0;font-size:1.25rem}
+
+p.lead{
+    margin:6px 0 0;
+    color:var(--muted)
+}
+
+
+/* Contenedor de tarjetas */
+.qa-cards{
+    display:grid;
+    gap:var(--gap);
+    margin-top:18px
+}
+
+
+/* Estilo para cada item usando <details> para accesibilidad */
+details.qa-item{
+    background:white;
+    border-radius:var(--radius);
+    box-shadow:var(--card-shadow);
+    padding:14px 14px;
+    outline: none
+}
+
+details.qa-item summary{
+    list-style:none;
+    display:flex;
+    align-items:center;
+    gap:12px;cursor:pointer
+}
+details[open] .icon-toggle{
+    transform:rotate(45deg)
+}
+
+
+/* Título del summary */
+.qa-title{
+    font-weight:600;
+    font-size:1rem
+}
+.qa-meta{
+    margin-left:auto;
+    color:var(--muted);
+    font-size:0.875rem
+}
+
+
+/* Icono circular */
+.qa-icon{
+    width:40px;
+    height:40px;
+    border-radius:8px;
+    background:rgba(91,192,235,0.12);
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    color:var(--celeste-2);
+    font-weight:700
+}
+
+
+/* Icono + rotated */
+.icon-toggle{
+    width:34px;
+    height:34px;
+    border-radius:6px;
+    background:var(--celeste-1);
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-weight:700;
+    transition:transform 150ms ease
+}
+
+
+/* Contenido de la respuesta */
+.qa-body{
+    margin-top:12px;
+    color:var(--text);
+    padding-right:6px
+}
+.qa-body p{
+    margin:0 0 10px
+}
+.qa-body ul{
+    margin:8px 0 12px 18px
+}
+.qa-body li{
+    margin-bottom:6px
+}
+
+
+/* Acciones rápidas (ej: imprimir, ver plan) */
+.qa-actions{
+    display:flex;
+    gap:8px;
+    margin-top:8px
+}
+.btn{
+    border:0;
+    padding:8px 12px;
+    border-radius:8px;
+    background:var(--celeste-2);
+    color:white;
+    font-weight:600;
+    cursor:pointer
+}
+.btn.ghost{
+    background:transparent;
+    color:var(--celeste-2);
+    border:1px solid rgba(0,168,232,0.12)
+}
+
+
+/* Responsive */
+@media (min-width:700px){
+.qa-cards{grid-template-columns:repeat(2,1fr)}
+}
+
+
+@media (max-width:420px){
+.qa-header{gap:10px}
+.qa-badge{width:48px;height:48px;font-size:18px}
+}
+
+/* --- Responsividad --- */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    .filters {
+        flex-direction: column;
+    }
+}

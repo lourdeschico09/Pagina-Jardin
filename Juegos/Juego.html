@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Juego de Preguntas para Niños</title>
+  <link rel="stylesheet" href="juego.css">
+</head>
+<body>
+
+<!-- Encabezado -->
+
+<header>
+    <h2>¡Aprendiendo Juntos!</h2>
+    <p>Aprende y juega mientras exploras cuentos y emociones.</p>
+  </header>
+
+  <!-- Menú -->
+  <nav>
+    <ul>
+      <li><a href="../index.html">INICIO</a></li>
+      <li><a href="../Cuentos.html">CUENTOS</a></li>
+      <li><a href="../Emociones.html">EMOCIONES</a></li>
+      <li><a href="../Normas.html">NORMAS DE CONVIVENCIA</a></li>
+         <li><a href="../Juegos_Multiples.html">JUEGOS</a></li>
+         <li><a href="../Canciones/Canciones.html">CANCIONES</a></li>
+    </ul>
+  </nav>
+  
+
+
+  <div id="configuracion">
+    <div class="niveles">
+      <button class="nivel nivel1" onclick="seleccionarNivel(1)">Nivel 1</button>
+      <button class="nivel nivel2" onclick="seleccionarNivel(2)">Nivel 2</button>
+      <button class="nivel nivel3" onclick="seleccionarNivel(3)">Nivel 3</button>
+      <button class="nivel nivel4" onclick="seleccionarNivel(4)">Nivel 4</button>
+    </div>
+    <div id="mensajeTiempo"></div>
+
+    <button id="botonInicio" onclick="iniciarJuego()" disabled>🎮 Iniciar juego</button>
+  </div>
+
+  <h1 id="tituloPregunta"></h1>
+
+  <img id="imagen" src="" alt="Imagen de pregunta" style="display:none;">
+  <div class="opciones" id="opciones"></div>
+
+  <button id="repetir" onclick="repetirPregunta()" style="display:none;" onmouseover="leerTexto('Repetir pregunta')">🔁 Repetir pregunta</button>
+
+  <div id="contador"></div>
+  <div id="tiempo"></div>
+  <div id="resultadoFinal" style="display:none;"></div>
+
+  <audio id="aplausos" src="aplausos.mp3" preload="auto"></audio>
+
+  <script src="juego.js"></script>
+</body>
+</html>

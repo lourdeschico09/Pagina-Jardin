@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navegando Juntos: Cuidado Inclusivo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="script.js"></script>
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <h1>Navegando Juntos</h1>
+            <p class="subtitle">Herramientas y Comunidad para el Cuidado Inclusivo</p>
+            <nav>
+                <a href="#brujula">Mi Brújula</a>
+                <a href="#modulos">Módulos</a>
+                <a href="#fyq">Preguntas y Respuestas</a>
+                <a href="../index.html">Niños</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- SECCIÓN MI BRÚJULA -->
+        <section id="brujula">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/compass.png" alt="Brújula" class="icon">Mi Brújula: Tablero Personalizado</h2>
+            <div class="filters">
+                <div class="filter-group">
+                    <h3>Filtrar por Rol:</h3>
+                    <label><input type="checkbox" name="role" value="familia"> familia</label>
+                    <label><input type="checkbox" name="role" value="docente"> Docente</label>
+                    <label><input type="checkbox" name="role" value="terapeuta"> Terapeuta</label>
+                </div>
+                <div class="filter-group">
+                    <h3>Filtrar por Discapacidad:</h3>
+                    <label><input type="checkbox" name="disability" value="autismo"> Autismo</label>
+                    <label><input type="checkbox" name="disability" value="sordera"> Sordera</label>
+                    <label><input type="checkbox" name="disability" value="ceguera"> Ceguera</label>                    
+                </div>
+            </div>
+
+
+            <div class="content-feed">
+                <!-- Contenido que se filtrará -->
+
+                <article class="card" data-role='["familia", "terapeuta"]' data-disability='["autismo"]'>
+                    <h4>Regulaciones     Sensorial</h4>
+                    <p>Experimenta una simulación de sobrecarga sensorial para entender mejor el mundo de una persona con autismo.</p>
+                    <a href="simulador_sensorial.html" class="link" data-tool="simulador-sensorial">Ver</a>
+                </article>
+                <article class="card" data-role='["docente"]' data-disability='["sordera"]'>
+                    <h4>Videoteca de LSA Interactivo</h4>
+                    <p>Aprende señas básicas del Lenguaje de Señas Argentino para comunicarte en el aula.</p>
+                    <a href="videoteca.html" class="link" data-tool="diccionario-lsa">Abrir Videoteca</a>
+                </article>
+                 <article class="card" data-role='["familia", "docente", "terapeuta"]' data-disability='["ceguera"]'>
+                    <h4>Banco de Recursos Sensoriales</h4>
+                    <p>Ideas y guías que estimulen el tacto, oído y olfato.</p>
+                    <a href="recursos sensoriales.html" class="link" data-tool="banco-recursos">Ver Recursos</a>
+                </article>
+                 <article class="card" data-role='["familia"]' data-disability='["sordera", "autismo"]'>
+                    <h4>Adaptando Mi Entorno</h4>
+                    <p>Guía con estrategias para adaptar el hogar, mejorar la iluminación y reducir el ruido.</p>
+                    <a href="guia de hogar.html" class="link" data-tool="adaptando-entorno">Ver Guía</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN MÓDULOS -->
+        <section id="modulos">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/learning.png" alt="Libro" class="icon">Módulos de Aprendizaje</h2>
+                <p>esta seccion es una guia de herramientas que se podrian utilizar para mejorar la calidad de vida de las personas que estan diagnosticadas con algun tipo de Discapacidad.</p>
+            <div class="modules-grid">     
+                
+                <div class="module-card">
+                    <h3>Autismo</h3>
+                    <p>Entendiendo el espectro, comunicación y herramientas prácticas.</p>
+                    <ul>
+                        <li>Guía sobre hipersensibilidad.</li>
+                        <li>Apoyos sociales y emocionales.</li>
+                        <li>Reto: Mi Día con Pictogramas.</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <h3>Sordera e Hipoacusia</h3>
+                    <p>Comunicación más allá de las palabras, LSA y adaptaciones.</p>
+                     <ul>
+                        <li>Introducción al Lenguaje de Señas.</li>
+                        <li>Diccionario Interactivo de LSA.</li>
+                        <li>Guía para adaptar el entorno.</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <h3>Ceguera y Baja Visión</h3>
+                    <p>Explorando con todos los sentidos y recursos sensoriales.</p>
+                     <ul>
+                        <li>Desarrollo táctil, auditivo y olfativo.</li>
+                        <li>Banco de recursos sensoriales.</li>
+                        <li>Audio Guías: Cuentos para Oír.</li>
+                    </ul>
+                </div>
+                <div class="module-card">
+                    <h3>Multidiscapacidad</h3>
+                    <p>Enfoque holístico, planes individualizados y fichas de apoyo.</p>
+                     <ul>
+                        <li>Principios de intervención temprana.</li>
+                        <li>Generador de Fichas de Apoyo.</li>
+                        <li>Estrategias de cuidado personalizado.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="fyq" class="qa-section" aria-labelledby="qa-title">
+<div class="qa-header">
+<div class="qa-badge">S.O.S</div>
+<div>
+<h2 id="qa-title">Preguntas y respuestas — ¿Qué hacer en un S.O.S.?</h2>
+<p class="lead">Respuestas breves y acciones prácticas para actuar con seguridad y respeto cuando una persona con discapacidad necesita ayuda.</p>
+</div>
+</div>
+
+
+<div class="qa-cards" role="list">
+
+
+<!-- Item 1 -->
+<details class="qa-item" role="listitem">
+<summary aria-expanded="false">
+<div class="qa-icon">1</div>
+<div class="qa-title">¿Qué hago si la persona está en riesgo físico inmediato?</div>
+<div class="qa-meta">Actuar con seguridad</div>
+<div class="icon-toggle" aria-hidden>+</div>
+</summary>
+<div class="qa-body">
+<p>Prioriza la seguridad: aleja peligros (tráfico, objetos), solicita ayuda profesional (emergencias) y mantén la calma.</p>
+<ul>
+<li>Si hay peligro inminente, llama al servicio de emergencias local.</li>
+<li>Explica brevemente la situación y si la persona tiene alguna condición que deban saber (epilepsia, alergias, medicamentos).</li>
+<li>Si la persona se mueve de forma brusca, evita sujetarla con fuerza — mejor crea distancia segura y busca ayuda entrenada.</li>
+</ul>
+<div class="qa-actions">
+<button class="btn" onclick="window.print()">Imprimir guía</button>
+<button class="btn ghost">Ver plan personalizado</button>
+</div>
+</div>
+</details>
+<!-- Item 2 -->
+<details class="qa-item" role="listitem">
+<summary aria-expanded="false">
+<div class="qa-icon">2</div>
+<div class="qa-title">¿Cómo comunicarme si la persona no habla o tiene dificultades?</div>
+<div class="qa-meta">Comunicación respetuosa</div>
+<div class="icon-toggle" aria-hidden>+</div>
+</summary>
+<div class="qa-body">
+<p>Usá medios visuales y gestos simples. Habla con frases cortas y ofrece opciones concretas.</p>
+<ul>
+<li>Muestra pictogramas o imágenes (comida, casa, ayuda) para que elija.</li>
+<li>Ofrece dos opciones máximo: "¿Quieres agua o salir?" en vez de preguntas abiertas.</li>
+<li>Evita forzar contacto físico; pide permiso antes de tocar.</li>
+</ul>
+</div>
+</details>
+
+
+<!-- Item 3 -->
+<details class="qa-item" role="listitem">
+<summary aria-expanded="false">
+<div class="qa-icon">3</div>
+<div class="qa-title">¿Cómo calmar una sobrecarga sensorial o crisis?</div>
+<div class="qa-meta">Ambiente y estrategias</div>
+<div class="icon-toggle" aria-hidden>+</div>
+</summary>
+<div class="qa-body">
+<p>Crea un espacio más controlado y ofrécele herramientas conocidas para autorregularse.</p>
+<ul>
+<li>Apaga ruidos fuertes, baja las luces y evita aglomeraciones.</li>
+<li>Ofrece auriculares, manta con peso, o un rincón tranquilo si la persona los usa.</li>
+<li>Permanece a distancia si eso la calma; no insistas en hablar si no quiere.</li>
+</ul>
+</div>
+</details>
+
+
+<!-- Item 4 -->
+<details class="qa-item" role="listitem">
+<summary aria-expanded="false">
+<div class="qa-icon">4</div>
+<div class="qa-title">¿A dónde debo llevar a la persona o quién contactar?</div>
+<div class="qa-meta">Contactos y recursos</div>
+<div class="icon-toggle" aria-hidden>+</div>
+</summary>
+<div class="qa-body">
+<p>Si es emergencia, servicios de urgencia. Si no, contactar a la familia o responsables y a profesionales de salud o discapacidad.</p>
+<ul>
+<li>Tener a mano una ficha con contactos de emergencia, condiciones médicas y medicamentos.</li>
+<li>Contactá a cuidadores o familiares antes de mover a la persona, salvo peligro inmediato.</li>
+</ul>
+</div>
+</details>
+
+
+<!-- Item 5 -->
+<details class="qa-item" role="listitem">
+<summary aria-expanded="false">
+<div class="qa-icon">5</div>
+<div class="qa-title">¿Qué NO debo hacer?</div>
+<div class="qa-meta">Errores comunes</div>
+<div class="icon-toggle" aria-hidden>+</div>
+</summary>
+<div class="qa-body">
+<p>Evita acciones que aumenten la angustia o pongan en riesgo la persona.</p>
+<ul>
+<li>No grites ni hagas movimientos bruscos que puedan asustar.</li>
+<li>No obligues a abrazar o socializar. Respeta los límites y signos de la persona.</li>
+<li>No asumas intenciones ni minimices lo que la persona expresa ("no es para tanto").</li>
+</ul>
+</div>
+</details>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Navegando Juntos. Un proyecto para la comunidad de Tafí Viejo y alrededores.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

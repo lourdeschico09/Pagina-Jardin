@@ -1,0 +1,269 @@
+
+body {
+  font-family: 'Comic Neue', cursive;
+  margin: 0;
+  background-color: #e0f7fa; /* Fondo celeste suave */
+  color: #333;
+   text-transform: uppercase;
+   font-size: 20px;
+   text-align: center;
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #80deea;
+  color: #004d40;
+}
+header h1 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 4rem;
+}
+header p {
+  font-size: 2rem;
+}
+
+/* ===== MENÚ  ===== */
+nav {
+  background: #4dd0e1;
+  padding: 15px 0;
+}
+
+/* lista horizontal */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+
+nav a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: white;
+  padding: 6px 4px;         /* espacio vertical para que el subrayado no tape texto */
+  position: relative;      
+  display: inline-block;    
+  transition: color 0.2s;
+}
+
+/* color al pasar el mouse (opcional) */
+nav a:hover {
+  color: #fff8c4; 
+}
+
+/* línea animada */
+nav a::after {
+  content: "";               /* importante */
+  position: absolute;        /* posicionamiento respecto al nav a */
+  left: 0;
+  bottom: -6px;              /* espacio debajo del texto */
+  height: 4px;               /* grosor de la línea */
+  width: 0;                  /* inicia en 0 */
+  background: #ff9f1c;       /* color amarillo/naranja */
+  border-radius: 2px;
+  transition: width 0.28s ease;
+}
+
+/* al hover (o focus) se expande */
+nav a:hover::after,
+nav a:focus::after {
+  width: 100%;
+}
+
+/* estado táctil / pulsado */
+nav a:active {
+  background-color: rgba(0,0,0,0.08);
+  border-radius: 6px;
+}
+
+
+
+/* ==== CUENTOS ==== */
+.cuentos-contenedor {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-content: center;
+  align-items: stretch; /* Hace que todas las tarjetas tengan la misma altura */
+  gap: 30px;
+  padding-left: 190px;
+  max-width: 900px;
+  margin: 0 auto;
+
+}
+
+.tarjeta-cuento {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* ✅ alinea todo hacia arriba */
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+
+}
+
+.contenido-cuento {
+  flex-grow: 1;          /* ✅ hace que el texto se expanda naturalmente */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* mantiene el botón pegado al texto */
+
+  text-align: center;
+}
+
+
+.tarjeta-cuento:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.3);
+}
+
+.tarjeta-cuento img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.contenido-cuento {
+  padding: 15px;
+  text-align: center;
+}
+
+.contenido-cuento h3 {
+  font-family: 'Fredoka One', cursive;
+  color: #004d40;
+  margin-bottom: 10px;
+}
+
+.contenido-cuento p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.btn-cuento {
+  background: #007bff;
+  color: white;
+  padding: 10px 10px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+  
+}
+
+.btn-cuento:hover {
+  background: #0056b3;
+}
+
+/*Ajuste responsive: una por fila en pantallas pequeñas */
+@media (max-width: 768px) {
+  .cuentos-contenedor {
+    grid-template-columns: 1fr; /* Una tarjeta por fila */
+  }
+}
+
+
+/* Media query para pantallas medianas (tablets) */
+@media (max-width: 1024px) {
+    .text {
+        font-size: 8vw; /* Aumenta el tamaño en pantallas medianas */
+    }
+}
+
+/* Media query para pantallas pequeñas (smartphones) */
+
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;   /*de fila → lista vertical */
+    align-items: center;
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 1.5rem;        /* letras más grandes */
+    display: block;
+    padding: 10px 0;
+  }
+   .text {
+        font-size: 10vw; /* Ajuste adicional en smartphones */
+    }
+
+}
+
+/* Media query para pantallas muy pequeñas (dispositivos muy pequeños) */
+@media (max-width: 480px) {
+    .text {
+        font-size: 12vw; /* Tamaño más grande en pantallas muy pequeñas */
+    }
+}
+
+
+.seccion  h2 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #004d40;;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.seccion h2:hover {
+  color: #004d40;;
+  text-shadow: 0 0 8px #004d40;
+}
+
+
+
+
+
+/* Footer */
+footer {
+  background: #004d40;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 600px) {
+  .encabezado {
+    width: 90%;
+  }
+
+  .btn {
+    width: 80%;
+    font-size: 1rem;
+  }
+
+  .pregunta {
+    font-size: 1.1rem;
+  }
+}
+
+/* Responsive */
+@media (max-width: 740px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .cuentos-contenedor{
+    margin-right: 200px;
+  }
+}
+

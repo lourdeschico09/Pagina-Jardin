@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emociones - Aprendiendo Juntos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Fredoka+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Emociones.css">
+</head>
+
+<body>
+  <!-- Encabezado -->
+  <header>
+    <h1>¡Aprendiendo Juntos!</h1>
+    <p>Aprende y juega mientras exploras cuentos y emociones.</p>
+  </header>
+
+  <!-- Menú -->
+  <nav>
+    <ul>
+      <li><a href="index.html">INICIO</a></li>
+      <li><a href="Cuentos.html">CUENTOS</a></li>
+      <li><a href="Emociones.html">EMOCIONES</a></li>
+      <li><a href="Normas.html">NORMAS DE CONVIVENCIA</a></li>
+      <li><a href="Juegos_Multiples.html">JUEGOS</a></li>
+      <li><a href="Canciones/Canciones.html">CANCIONES</a></li>
+    </ul>
+  </nav>
+
+  <section class="seccion">
+    <h2>Conociendo las Emociones</h2>
+    
+    <div class="tarjetas">
+      <!-- Alegría -->
+      <div class="tarjeta emocion Felicidad" role="button" tabindex="0" aria-label="Felicidad"
+        onclick="narrate('YO SOY ALEGRÍA. ESTOY ALEGRE CUANDO JUEGO CON MIS AMIGOS'); playAudio('alegria')">
+        <audio id="audio-alegria" src="Audios_Emociones/alegria.mp3" preload="auto"></audio>
+        <div class="Imagen">
+          <img src="Emociones/Alegre.png" alt="Felicidad">
+        </div>
+        <div class="text-content">
+          <h4>Felicidad</h4>
+          <p><strong>YO SOY ALEGRÍA</strong></p>
+          <p>ESTOY ALEGRE CUANDO JUEGO CON MIS AMIGOS</p>
+        </div>
+      </div>
+
+      <!-- Tristeza -->
+      <div class="tarjeta emocion Tristeza" role="button" tabindex="0" aria-label="Tristeza"
+        onclick="narrate('YO SOY TRISTEZA. ESTOY TRISTE CUANDO ME LASTIMO'); playAudio('tristeza')">
+        <audio id="audio-tristeza" src="Audios_Emociones/tristeza.mp3" preload="auto"></audio>
+        <div class="Imagen">
+          <img src="Emociones/Triste.png" alt="Tristeza">
+        </div>
+        <div class="text-content">
+          <h4>Tristeza</h4>
+          <p><strong>YO SOY TRISTEZA</strong></p>
+          <p>ESTOY TRISTE CUANDO ME LASTIMO</p>
+        </div>
+      </div>
+
+      <!-- Enojo -->
+      <div class="tarjeta emocion Enojo" role="button" tabindex="0" aria-label="Enojo"
+        onclick="narrate('YO SOY ENOJO. ESTOY ENOJADO CUANDO ME QUITAN ALGO'); playAudio('furia')">
+        <audio id="audio-furia" src="Audios_Emociones/furia.mp3" preload="auto"></audio>
+        <div class="Imagen">
+          <img src="Emociones/Enfadado.png" alt="Enojo">
+        </div>
+        <div class="text-content">
+          <h4>Enojo</h4>
+          <p><strong>YO SOY ENOJO</strong></p>
+          <p>ESTOY ENOJADO CUANDO ME QUITAN ALGO</p>
+        </div>
+      </div>
+
+      <!-- Aburrimiento -->
+      <div class="tarjeta emocion Aburrido" role="button" tabindex="0" aria-label="Aburrido"
+        onclick="narrate('YO SOY ABURRIMIENTO. ESTOY ABURRIDO CUANDO NO HAY JUEGOS'); playAudio('aburrimiento')">
+        <audio id="audio-aburrimiento" src="Audios_Emociones/aburrimiento.mp3" preload="auto"></audio>
+        <div class="Imagen">
+          <img src="Emociones/Aburrido.png" alt="Aburrido">
+        </div>
+        <div class="text-content">
+          <h4>Aburrimiento</h4>
+          <p><strong>YO SOY ABURRIMIENTO</strong></p>
+          <p>ESTOY ABURRIDO CUANDO NO HAY JUEGOS</p>
+        </div>
+      </div>
+
+      <!-- Miedo -->
+      <div class="tarjeta emocion Miedo" role="button" tabindex="0" aria-label="Miedo"
+        onclick="narrate('YO SOY MIEDO. TENGO MIEDO CUANDO ESTÁ OSCURO'); playAudio('miedo')">
+        <audio id="audio-miedo" src="Audios_Emociones/miedo.mp3" preload="auto"></audio>
+        <div class="Imagen">
+          <img src="Emociones/Asustado.png" alt="Miedo">
+        </div>
+        <div class="text-content">
+          <h4>Miedo</h4>
+          <p><strong>YO SOY MIEDO</strong></p>
+          <p>TENGO MIEDO CUANDO ESTÁ OSCURO</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2024/2025 Alumnos de 3° de Desarrollo de Software - ISSC - Todos los derechos reservados</p>
+  </footer>
+
+  
+
+  <script src="Emociones.js"></script>
+</body>
+
+</html>

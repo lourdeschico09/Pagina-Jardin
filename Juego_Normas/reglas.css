@@ -1,0 +1,288 @@
+/* ======== ESTILOS GENERALES ======== */
+* {
+  transition: all 0.3s;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e0f7fa;
+  color: #333;
+  margin: 0;
+  font-family: "Jost", sans-serif;
+}
+
+
+/* Encabezado */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #80deea;
+  color: #004d40;
+}
+header h1 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 4rem;
+}
+header p {
+  font-size: 2rem;
+}
+
+/* -------- MENÚ --------- */
+nav {
+  background: #4dd0e1;
+  padding: 15px 0;
+}
+
+/* lista horizontal */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: white;
+  padding: 6px 4px; /* espacio vertical para que el subrayado no tape texto */
+  position: relative;      
+  display: inline-block;    
+  transition: color 0.2s;
+}
+
+/* color al pasar el mouse */
+nav a:hover {
+  color: #fff8c4; 
+}
+
+/* línea animada */
+nav a::after {
+  content: "";               /* importante */
+  position: absolute;        /* posicionamiento respecto al nav a */
+  left: 0;
+  bottom: -6px;              /* espacio debajo del texto */
+  height: 4px;               /* grosor de la línea */
+  width: 0;                  /* inicia en 0 */
+  background: #ff9f1c;       /* color amarillo/naranja */
+  border-radius: 2px;
+  transition: width 0.28s ease;
+}
+
+/* al hover se expande */
+nav a:hover::after,
+nav a:focus::after {
+  width: 100%;
+}
+
+/* estado táctil / pulsado */
+nav a:active {
+  background-color: rgba(0,0,0,0.08);
+  border-radius: 6px;
+}
+
+
+/* ======== CONTENEDOR PRINCIPAL ======== */
+.contenedor {
+  width: 98vw;
+  height: 97vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #e0f7fa;
+}
+
+/* ======== ENCABEZADO ======== */
+.encabezado {
+  background-color: white;
+  min-width: 300px;
+  width: 70%;
+  max-width: 600px;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* ======== CATEGORÍA Y PREGUNTA ======== */
+.categoria {
+  text-align: center;
+  color: #0e7404;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.numero {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.pregunta {
+  padding: 10px;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+/* ======== IMAGEN ======== */
+.imagen {
+  object-fit: cover;
+  height: 200px;
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* ======== BOTONES ======== */
+.btn {
+  background: white;
+  width: 60%;
+  max-width: 550px;
+  padding: 10px;
+  margin: 6px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  text-align: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #84b6f4;
+  transform: scale(1.05);
+  border-color: #3d7df4;
+}
+
+/* ======== FOOTER ======== */
+/* Footer */
+footer {
+  background: #004d40;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+
+/* Media query para pantallas medianas (tablets) */
+@media (max-width: 1024px) {
+    .text {
+        font-size: 8vw; /* Aumenta el tamaño en pantallas medianas */
+    }
+}
+
+/* Media query para pantallas pequeñas (smartphones) */
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;   /* 🔹 de fila → lista vertical */
+    align-items: center;
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 1.5rem;        /* 🔹 letras más grandes */
+    display: block;
+    padding: 10px 0;
+  }
+   .text {
+        font-size: 10vw; /* Ajuste adicional en smartphones */
+    }
+
+}
+
+
+/* Media query para pantallas muy pequeñas (dispositivos muy pequeños) */
+@media (max-width: 480px) {
+    .text {
+        font-size: 12vw; /* Tamaño más grande en pantallas muy pequeñas */
+    }
+}
+
+
+/* ------- Tarjetas de 2 filas ---------*/
+
+/* Tablets (pantallas hasta 1024px) */
+@media (max-width: 1024px) {
+  #cortesia .tarjetas {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+}
+
+/* Smartphones (pantallas hasta 768px) */
+@media (max-width: 768px) {
+  #cortesia .tarjetas {
+    grid-template-columns: repeat(2, 1fr); /* Dos por fila */
+    gap: 15px;
+    padding: 10px;
+  }
+
+  #cortesia .tarjeta img {
+    max-width: 130px;
+  }
+
+  #cortesia .tarjeta h4 {
+    font-size: 16px;
+  }
+
+  #cortesia .tarjeta p {
+    font-size: 13px;
+  }
+ 
+}
+
+/* Celulares muy pequeños (menos de 480px) */
+@media (max-width: 480px) {
+  #cortesia .tarjetas {
+    grid-template-columns: 1fr; /* Una por fila */
+    gap: 12px;
+  }
+
+  #cortesia .tarjeta img {
+    max-width: 120px;
+  }
+
+  #cortesia .tarjeta h4 {
+    font-size: 15px;
+  }
+
+  #cortesia .tarjeta p {
+    font-size: 12px;
+  }
+}
+
+/* 🔹 Ajuste para que las imágenes no se corten ni se vean grandes */
+@media (max-width: 768px) {
+  #cortesia .tarjeta img {
+    width: 100%;
+    height: auto;
+    max-width: 150px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  #cortesia .tarjeta img {
+    max-width: 130px;
+  }
+}
+@media (max-width: 480px) {
+  #cortesia .tarjeta img {
+    max-width: 130px;
+  }
+}
+
+
+/* Responsive */
+@media (max-width: 740px) {
+  header h1 {
+    font-size: 2rem;
+  }
+}

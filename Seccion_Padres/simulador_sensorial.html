@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estímulo Sensorial - Navegando Juntos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sensorial.css">
+   <script src="sensoriales.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Navegando Juntos</h1>
+            <p class="subtitle">Estímulo Sensorial: Activando los Sentidos</p>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="#visual">Visual</a>
+                <a href="#auditivo">Auditivo</a>
+                <a href="#tactil">Táctil</a>
+                <a href="#generales">Generales</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- SISTEMA DE FILTRADO -->
+        <section class="sensory-filters">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/filter.png" alt="Filtro" class="icon">Filtrar Recursos Sensoriales</h2>
+            
+            <div class="filters-grid">
+                <div class="filter-group">
+                    <h3>Por Sentido:</h3>
+                    <label><input type="checkbox" name="sense" value="visual" checked> Visual</label>
+                    <label><input type="checkbox" name="sense" value="auditivo" checked> Auditivo</label>
+                    <label><input type="checkbox" name="sense" value="tactil" checked> Táctil</label>
+                    <label><input type="checkbox" name="sense" value="generales" checked> Generales</label>
+                </div>
+                
+                <div class ="ocular" class="filter-group">
+                    <h3>Por Tema:</h3>
+                    <label><input type="checkbox" name="tema" value="sintomas" checked> Síntomas</label>
+                    <label><input type="checkbox" name="tema" value="estrategias" checked> Estrategias</label>
+                </div>
+                
+                
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Buscar actividades por nombre o material...">
+                <button id="search-btn">Buscar</button>
+            </div>
+        </section>
+
+        <!-- SECCIÓN ESTÍMULO VISUAL -->
+        <section id="visual" class="sensory-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/eye.png" alt="Ojo" class="icon">Estímulo Visual</h2>
+            <p class="section-description">Informacion para la regulacion sensorial visual </p>
+            
+            <div class="activities-grid">
+                <article class="activity-card" data-sense="visual" data-difficulty="sintomas"  data-tags="luz color movimiento">
+                    
+                    <div class="activity-header">
+                        <h3>Hiposensibilidad visual</h3>
+                        <span class="explicacion">Que es?</span>
+                    </div>
+                    <p class="activity-description">La hiposensibilidad visual es una respuesta sensorial disminuida a los estímulos visuales. 
+                        Esto significa que una persona con hiposensibilidad visual puede no percibir detalles o cambios sutiles en su entorno de la misma manera que otras personas.</p>
+                    
+                        <div class="activity-description">
+                        <ul>
+                            <li>Busca luces, pantallas o reflejos constantemente.</li>
+                            <li>Se acerca mucho a los objetos para verlos.</li>
+                            <li>Visión borrosa o distorsionada.</li> 
+                            <li>mala percepción de la profundidad.</li>                          
+                        </ul>
+                    </div>
+
+                    <div class="activity-description">
+                       <h3>Estrategias</h3>
+                        <ul>
+                            <li>💡 Juegos visuales controlados: burbujas, luces suaves, linternas de colores.</li>
+                            <li>📘 Usar pictogramas grandes y contrastados.</li>
+                            <li>🧩 Actividades visuales organizadas: ordenar por color, tamaño o forma.</li> 
+                            <li>👓 Revisiones oftalmológicas regulares.</li>                          
+                        </ul>
+                    </div>
+
+                    <button class="activity-details-btn" data-activity="botellas-luz">Ver ejemplo de estrategia</button>
+                </article>
+
+                <article class="activity-card" data-sense="visual" data-difficulty="media" data-time="moderado" data-tags="color arte creatividad">
+                    
+                    <div class="activity-header">
+                        <h3>Hipersensibilidad visual</h3>
+                        <span class="explicacion">Que es?</span>
+                    </div>
+                    <p class="activity-description">La hipersensibilidad visual es la intolerancia a la luz (también llamada fotofobia), 
+                        donde luces brillantes o incluso las normales causan malestar, dolor ocular, dolor de cabeza y/o visión borrosa</p>
+                    
+                        <div class="activity-description">
+                       <h4>Sintomas Comunes</h4>
+                        <ul>
+                            <li>Molestia con luces brillantes, pantallas o ambientes caóticos.</li>
+                            <li>Dificultad para mirar a la cara o a los ojos.</li>
+                            <li>Se tapa los ojos o evita mirar.</li>
+                        </ul>
+                    </div>
+
+                    <div class="activity-description">
+                       <h4>Estrategias</h4>
+                        <ul>
+                            <li>💡 Usar iluminación natural o difusa.</li>
+                            <li>🕶️ Lentes con filtro o visera.</li>
+                            <li>🧘‍♀️ Espacios ordenados y con pocos estímulos visuales.</li>
+                            <li>🎨 Evitar contrastes fuertes y colores fluorescentes.</li>
+                            <li>🖼️ Usar fondos simples en materiales visuales o educativos.</li>
+                           
+                        </ul>
+                    </div>
+                    <button class="activity-details-btn" data-activity="caja-luz">Ver ejemplo de estrategia</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN ESTÍMULO AUDITIVO -->
+        <section id="auditivo" class="sensory-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/headphones.png" alt="Audífonos" class="icon">Estímulo Auditivo</h2>
+            <p class="section-description">Informacion sobre la discriminación y apreciación sonora</p>
+            
+            <div class="activities-grid">
+                
+                <article class="activity-card" data-sense="auditivo" data-difficulty="alta" data-time="extendido" data-tags="musica naturaleza agua">
+                    <div class="activity-header">
+                            <h3>Hipersensibilidad auditiva</h3>
+                            <span class="explicacion">Que es?</span>
+                     </div>
+                    <p class="activity-description">La hipersensibilidad auditiva, también conocida como hiperacusia,
+                         es un trastorno en el que los sonidos cotidianos se perciben como demasiado altos, incómodos o incluso dolorosos</p>
+                    
+                    <div class="activity-description">
+                       <h3>Sintomas Comunes</h3>
+                        <ul>
+                            <li>Molestia o ansiedad ante ruidos fuertes o inesperados.</li>
+                            <li>Taparse los oídos.</li>
+                            <li>Dificultad para concentrarse en entornos ruidosos.</li>                         
+                        </ul>
+                    </div>
+                
+                    <div class="activity-description">
+                       <h3>Estrategias</h3>
+                        <ul>
+                            <li>🎧 Auriculares con cancelación de ruido o tapones suaves.</li>
+                            <li>🔊 Ambientes con sonido controlado: reducir eco, evitar música de fondo constante.</li>
+                            <li>🗓️ Anticipar ruidos fuertes: avisar antes de aspirar, cortar el pasto o hacer sonar una alarma.</li> 
+                            <li>🧘‍♀️ Espacios de calma sonora: una habitación tranquila o rincón con luces suaves.</li>        
+                            <li>🎵 Ruido blanco o sonidos suaves: mar, lluvia, música instrumental.</li>                  
+                        </ul>
+                    </div>
+                <button class="activity-details-btn" data-activity="jardin-sonoro">Ver ejemplo de estrategia</button>
+
+                </article>
+                
+                <article class="activity-card" data-sense="auditivo" data-difficulty="alta" data-time="extendido" data-tags="musica naturaleza agua">
+                    
+                    <div class="activity-header">
+                        <h3>Hiposensibilidad auditiva</h3>
+                        <span class="explicacion">Que es?</span>                    
+                    </div>
+                        
+                    <p class="activity-description">La hiposensibilidad auditiva se refiere a una menor sensibilidad al sonido, lo que significa que la persona 
+                        puede no reaccionar a ruidos fuertes o necesitar estímulos sonoros más intensos. 
+                        Esto puede manifestarse como no responder cuando se le llama por su nombre, disfrutar de actividades que generan mucho ruido, o subir el volumen de dispositivos electrónicos al máximo.</p>
+                    
+                        <div class="activity-description">
+                        <h3>Sintomas Comunes</h3>
+                        <ul>
+                            <li>Parece no escuchar cuando se le habla.</li>
+                            <li>Dificultad para responder a sonidos suaves o voces bajas.</li>
+                            <li>Habla en voz alta o grita con frecuencia.</li>       
+                            <li>Le gustan los sonidos fuertes o repetitivos.</li>                  
+                        </ul>
+
+                        <div class="activity-description">
+                        <h3>Estrategias</h3>
+                        <ul>
+                            <li>🔔 Usar sonidos motivadores: campanitas, canciones favoritas.</li>
+                            <li>🎤 Hablar con entonación expresiva y pausada.</li>
+                            <li>🎧 Proporcionar estímulos auditivos controlados: juegos con instrumentos o aplicaciones musicales.</li>                         
+                        </ul>
+
+                <button class="activity-details-btn" data-activity="botellas-sonoras">Ver ejemplo de estrategia</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN ESTÍMULO TÁCTIL -->
+        <section id="tactil" class="sensory-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/hand.png" alt="Mano" class="icon">Estímulo Táctil</h2>
+            <p class="section-description">Actividades para explorar texturas y desarrollar el sentido del tacto</p>
+            
+            <div class="activities-grid">
+                <article class="activity-card" data-sense="tactil" data-difficulty="baja" data-time="rapido" data-tags="textura manos frio calor">
+                    
+                    <div class="activity-header">
+                        <h3>Hipersensibilidad Tactil</h3>
+                        <span class="explicacion">Que es?</span>
+                    </div>
+                    <p class="activity-description">La hipersensibilidad táctil es una reacción exagerada a estímulos táctiles que la mayoría de las personas no notaría, como la textura de la ropa, ciertos alimentos,
+                         o el contacto físico. Esto puede causar malestar, evitando el contacto físico, prefiriendo ciertas texturas o manifestando rechazo a actividades como lavarse los dientes o peinarse.</p>
+                   
+                        <div class="activity-description">
+                        <h3>Sintomas Comunes</h3>
+                        <ul>
+                            <li>Molestia con ciertas telas o etiquetas.</li>
+                            <li>Rechazo al contacto físico o a peinarse.</li>
+                            <li>Evita tocar objetos pegajosos, ásperos o húmedos.</li>                
+                        </ul>
+
+                        <div class="activity-description">
+                        <h3>Estrategias</h3>
+                        <ul>
+                            <li>👕 Ropa suave y sin etiquetas.</li>
+                            <li>🧤 Permitir el uso de guantes o mangas largas en actividades táctiles.</li>
+                            <li>🧸 Incluir materiales predecibles: almohadas de peso, peluches o mantas suaves.</li>
+                            <li>🛁 Actividades sensoriales calmadas: masajes con crema, agua tibia, cepillado terapéutico (bajo supervisión profesional).</li>                         
+                        </ul>
+                             <button class="activity-details-btn" data-activity="botellas-aromaticas">Ver ejemplo de estrategia</button>
+                
+                </article>
+                             
+                <article class="activity-card" data-sense="tactil" data-difficulty="baja" data-time="rapido" data-tags="textura manos frio calor">
+                    
+                    <div class="activity-header">
+                        <h3>Hiposensibilidad Tactil</h3>
+                        <span class="explicacion">Que es?</span>
+                    </div>
+                    <p class="activity-description">La hiposensibilidad táctil es una disminución de la sensibilidad al tacto y al movimiento, lo que significa que una persona no reacciona con la misma intensidad a los estímulos 
+                        que la mayoría de las personas. Esto puede llevar a que la persona busque más estímulos, como buscar presión fuerte, abrazos intensos o morderse las uñas, y a que no note ciertos tipos de dolor o lesiones.</p>
+                   
+                        <div class="activity-description">
+                        <h3>Sintomas Comunes</h3>
+                        <ul>
+                            <li>Busca tocar todo.</li>
+                            <li>Se empuja o choca con objetos.</li>
+                            <li>Le gustan las sensaciones intensas (frotar, apretar, moverse)</li>                
+                        </ul>
+
+                        <div class="activity-description">
+                        <h3>Estrategias</h3>
+                        <ul>
+                            <li>🪀 Juguetes sensoriales o fidget toys.</li>
+                            <li>🧺 Actividades con peso: mantas pesadas, chalecos con peso, abrazos firmes.</li>
+                            <li>🎨 Juegos con texturas: arena, plastilina, arroz, agua, gelatina.</li>
+                            <li>💪 Ejercicio físico regular: columpiarse, saltar, empujar objetos, trepar.</li>                         
+                        </ul>
+
+                    <button class="activity-details-btn" data-activity="panel-texturas">Ver ejemplo de estrategia</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN ESTÍMULO GENERALES -->
+        <section id="generales" class="sensory-section">
+            <h2>>Estímulo Generales</h2>
+            <p class="section-description">Actividades Generales que se pueden aplicar a cualquier tipo de Discapacidad</p>
+            
+            <div class="activities-grid">
+                <article class="activity-card" data-sense="generales" data-difficulty="media" data-time="moderado" data-tags="aroma hierbas especias">
+                    <div class="activity-header">
+                        <h3>Estimulos Generales de Autoregulacion</h3>
+                        <span class="explicacion">Que es?</span>
+                    </div>
+                    <p class="activity-description">Son estrategias que pueden aplicarse a cualquier tipo de sensibilidad sensorial para ayudar a la persona a autorregularse y manejar mejor sus respuestas sensoriales.</p>
+                       
+                        <div class="activity-description">
+                        <h3>Estrategias</h3>
+                        <ul>
+                            <li>🧭 Rincón sensorial: espacio seguro con objetos calmantes (pelotas, almohadas, música, luces suaves).</li>
+                            <li>🕰️ Rutinas predecibles: ayudan a reducir ansiedad.</li>
+                            <li>🧩 Historias sociales y pictogramas: para anticipar experiencias sensoriales.</li>
+                            <li>🧘 Técnicas de respiración y movimiento: yoga infantil, balanceo suave, presión profunda.</li>
+                            <li>Comunicación alternativa: enseñar a expresar “esto me molesta” o “necesito un descanso” con pictos o gestos.</li>                         
+                        </ul>
+
+                    <button class="activity-details-btn" data-activity="panel-texturas">Ver ejemplo de estrategia</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL PARA DETALLES DE ACTIVIDAD -->
+    <div id="activity-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h3 id="modal-activity-title">Título de la Actividad</h3>
+            <div id="modal-activity-content">
+                <!-- Contenido dinámico se insertará aquí -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Navegando Juntos. Recursos de Estímulo Sensorial.</p>
+        </div>
+    </footer>
+
+    <script src="sensory.js"></script>
+</body>
+</html>

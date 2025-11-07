@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Juego de Memoria - Jardín</title>
+  <link rel="stylesheet" href="Memoria.css" />
+</head>
+<body>
+
+
+ <!-- Encabezado -->
+  <header>
+    <h1>¡Aprendiendo Juntos!</h1>
+    <p>Aprende y juega mientras exploras cuentos y emociones.</p>
+  </header>
+
+  <!-- Menú -->
+  <nav>
+    <ul>
+      <li><a href="../index.html">INICIO</a></li>
+      <li><a href="../Cuentos.html">CUENTOS</a></li>
+      <li><a href="../Emociones.html">EMOCIONES</a></li>
+      <li><a href="../Normas.html">NORMAS DE CONVIVENCIA</a></li>
+       <li><a href="../Juegos_Multiples.html">JUEGOS</a></li>
+       <li><a href="../Canciones/Canciones.html">CANCIONES</a></li>
+    </ul>
+  </nav>
+
+
+
+
+
+
+
+  <!-- Pantalla de Bienvenida -->
+  <div id="pantalla-bienvenida" class="pantalla">
+    <img src="Imagenes_Memoria/Niños_Saludando.png" alt="Bienvenida" class="bienvenida-img">
+    <h2>¡Hola, pequeño explorador!</h2>
+    <p>¿Listo para jugar a la memoria?</p>
+    <button id="btn-empezar">¡Vamos!</button>
+  </div>
+
+  <!-- Juego -->
+  <header>
+    <h1>Juego de Memoria</h1>
+    <p>¡Encuentra los pares iguales!</p>
+  </header>
+
+  <main>
+    <div id="nivel-info">
+      <h2>Nivel <span id="nivel-num">1</span></h2>
+      <button id="btn-sonido" class="btn-sonido">🔊</button>
+    </div>
+
+    <div id="tablero" class="tablero"></div>
+
+    <div id="pantalla-ganar" class="pantalla oculta">
+      <h2>¡Muy bien!</h2>
+      <p>Completaste el nivel.</p>
+      <button id="btn-siguiente">Siguiente nivel</button>
+      <button id="btn-reiniciar">Volver a jugar</button>
+    </div>
+  </main>
+
+  <audio id="audio-fondo" loop>
+    <source src="sonidos/fondo.mp3" type="audio/mpeg">
+  </audio>
+
+
+
+ <!-- Footer -->
+  <footer>
+    <p>© 2024/2025 Alumnos de 3° de Desarrollo de Software - ISSC - Todos los derechos reservados</p>
+  </footer>
+
+
+  <script src="Memoria.js"></script>
+</body>
+</html>

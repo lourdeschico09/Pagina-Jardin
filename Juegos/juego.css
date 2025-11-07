@@ -1,0 +1,199 @@
+body {
+  font-family: 'Comic Neue', cursive;
+  margin: 0;
+  background-color: #e0f7fa; /* Fondo celeste suave */
+  color: #333;
+   text-transform: uppercase;
+   font-size: 20px;
+   text-align: center;
+   
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #80deea;
+  color: #004d40;
+}
+header h2{
+  font-family: 'Fredoka One', cursive;
+  font-size: 4rem;
+}
+header p {
+  font-size: 2rem;
+}
+
+/* -------- MENÚ --------- */
+nav {
+  background: #4dd0e1;
+  padding: 15px 0;
+}
+
+/* lista horizontal */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: white;
+  padding: 6px 4px; /* espacio vertical para que el subrayado no tape texto */
+  position: relative;      
+  display: inline-block;    
+  transition: color 0.2s;
+}
+
+/* color al pasar el mouse */
+nav a:hover {
+  color: #fff8c4; 
+}
+
+/* línea animada */
+nav a::after {
+  content: "";               /* importante */
+  position: absolute;        /* posicionamiento respecto al nav a */
+  left: 0;
+  bottom: -6px;              /* espacio debajo del texto */
+  height: 4px;               /* grosor de la línea */
+  width: 0;                  /* inicia en 0 */
+  background: #ff9f1c;       /* color amarillo/naranja */
+  border-radius: 2px;
+  transition: width 0.28s ease;
+}
+
+/* al hover se expande */
+nav a:hover::after,
+nav a:focus::after {
+  width: 100%;
+}
+
+/* estado táctil / pulsado */
+nav a:active {
+  background-color: rgba(0,0,0,0.08);
+  border-radius: 6px;
+}
+
+
+
+
+h1 {
+  color: #ff6f00;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.niveles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding: 30px;
+}
+
+.nivel {
+  padding: 0.8rem 1.5rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+  color: white;
+}
+
+.nivel1 { background-color: #4caf50; }
+.nivel2 { background-color: #2196f3; }
+.nivel3 { background-color: #ff9800; }
+.nivel4 { background-color: #f44336; }
+
+#botonInicio {
+  margin-top: 0.7rem;
+  padding: 0.8rem 1.5rem;
+  font-size: 1.2rem;
+  background-color: #ffcc80;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+ 
+ 
+}
+
+#botonInicio:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+}
+
+#mensajeTiempo {
+  margin-top: 0.3rem;
+  font-weight: bold;
+  color: #333;
+  
+
+}
+
+#imagen {
+  width: 200px;
+  height: auto;
+  margin: 1rem auto;
+  border: 4px solid #ddd;
+  border-radius: 1rem;
+}
+
+.opciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.opcion {
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 1rem;
+  padding: 1rem 2rem;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  text-transform: uppercase;
+}
+
+.opcion.correcta {
+  background-color: #a5d6a7;
+  border-color: #388e3c;
+}
+
+.opcion.incorrecta {
+  background-color: #ef9a9a;
+  border-color: #d32f2f;
+}
+
+#repetir {
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  font-size: 1.2rem;
+  background-color: #ffb74d;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+#contador, #tiempo {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+}
+
+#resultadoFinal {
+  font-size: 2rem;
+  margin-top: 2rem;
+  color: #00796b;
+}
+
+
+
+

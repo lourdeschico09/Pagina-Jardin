@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco de Recursos Sensoriales - Navegando Juntos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="recursos.css">
+    <script src="recursos.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Navegando Juntos</h1>
+            <p class="subtitle">Banco de Recursos Sensoriales: Ideas y Guías Prácticas</p>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="#tacto">Sentido del Tacto</a>
+                <a href="#oido">Sentido del Oído</a>
+                <a href="#olfato">Sentido del Olfato</a>
+                <a href="#agregar-recurso">Agregar Recurso</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- SECCIÓN AGREGAR RECURSO -->
+        <section id="agregar-recurso" class="resource-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/add-file.png" alt="Agregar recurso" class="icon">Agregar Nuevo Recurso</h2>
+            <div class="add-resource-form">
+                <div class="form-group">
+                    <label for="resource-title">Título del Recurso:</label>
+                    <input type="text" id="resource-title" placeholder="Ej: Botellas Sensoriales de Colores" required>
+                </div>
+                <div class="form-group">
+                    <label for="resource-section">Sección:</label>
+                    <select id="resource-section" required>
+                        <option value="">Selecciona una sección</option>
+                        <option value="tacto">Sentido del Tacto</option>
+                        <option value="oido">Sentido del Oído</option>
+                        <option value="olfato">Sentido del Olfato</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="resource-description">Descripción:</label>
+                    <textarea id="resource-description" placeholder="Describe el recurso, materiales necesarios y beneficios..." rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="resource-materials">Materiales Necesarios:</label>
+                    <textarea id="resource-materials" placeholder="Lista de materiales separados por comas..." rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="resource-instructions">Instrucciones Paso a Paso:</label>
+                    <textarea id="resource-instructions" placeholder="Describe cada paso del proceso..." rows="5" required></textarea>
+                </div>
+                <button id="add-resource-btn" class="cta-button">Agregar al Banco de Recursos</button>
+            </div>
+
+            <!-- BOTÓN PARA BORRAR TODOS LOS RECURSOS -->
+            <div class="admin-actions">
+                <button id="clear-all-resources" class="clear-button">
+                    <img src="https://img.icons8.com/ios-filled/50/000000/delete.png" alt="Borrar" class="icon-small">
+                    Borrar Todos los Recursos
+                </button>
+                <p class="admin-warning">⚠️ Esta acción no se puede deshacer</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SENTIDO DEL TACTO -->
+        <section id="tacto" class="resource-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/hand.png" alt="Tacto" class="icon">Sentido del Tacto</h2>
+            <p class="section-description">Recursos para estimular el sentido del tacto y explorar diferentes texturas</p>
+            
+            <div class="resources-grid" id="resources-tacto">
+                <!-- Recursos predefinidos -->
+                <article class="resource-card" data-section="tacto">
+                    <div class="resource-header">
+                        <h3>Panel de Texturas Multisensorial</h3>
+                        <span class="resource-section-badge">Tacto</span>
+                    </div>
+                    <div class="resource-content">
+                        <p class="resource-description">Panel con diferentes materiales para experimentar diversas texturas y desarrollar la discriminación táctil.</p>
+                        
+                        <div class="resource-details">
+                            <h4>Materiales Necesarios:</h4>
+                            <ul>
+                                <li>Tabla de madera o cartón duro</li>
+                                <li>Lija de diferentes gruesos</li>
+                                <li>Algodón, esponja, felpa</li>
+                                <li>Plástico de burbujas</li>
+                                <li>Pegamento fuerte</li>
+                                <li>Botones, cuentas grandes</li>
+                            </ul>
+                            
+                            <h4>Instrucciones:</h4>
+                            <ol>
+                                <li>Cortar la tabla al tamaño deseado</li>
+                                <li>Preparar los diferentes materiales texturizados</li>
+                                <li>Pegar cada material en secciones separadas</li>
+                                <li>Dejar secar completamente</li>
+                                <li>Presentar al niño para exploración guiada</li>
+                            </ol>
+                            
+                            <h4>Beneficios Sensoriales:</h4>
+                            <ul>
+                                <li>Desarrollo de discriminación táctil</li>
+                                <li>Estimulación de receptores cutáneos</li>
+                                <li>Mejora la coordinación ojo-mano</li>
+                                <li>Favorece la exploración segura</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="resource-card" data-section="tacto">
+                    <div class="resource-header">
+                        <h3>Caja de Arena Sensorial</h3>
+                        <span class="resource-section-badge">Tacto</span>
+                    </div>
+                    <div class="resource-content">
+                        <p class="resource-description">Caja con arena kinética o arena común para juegos de exploración táctil.</p>
+                        
+                        <div class="resource-details">
+                            <h4>Materiales Necesarios:</h4>
+                            <ul>
+                                <li>Caja plástica grande</li>
+                                <li>Arena kinética o arena limpia</li>
+                                <li>Pequeños juguetes o objetos</li>
+                                <li>Palas, rastrillos pequeños</li>
+                                <li>Moldes de diferentes formas</li>
+                            </ul>
+                            
+                            <h4>Instrucciones:</h4>
+                            <ol>
+                                <li>Llenar la caja con arena hasta 1/3 de su capacidad</li>
+                                <li>Agregar juguetes y herramientas de juego</li>
+                                <li>Invitar al niño a explorar libremente</li>
+                                <li>Guiar actividades específicas como buscar objetos</li>
+                            </ol>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SENTIDO DEL OÍDO -->
+        <section id="oido" class="resource-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/headphones.png" alt="Oído" class="icon">Sentido del Oído</h2>
+            <p class="section-description">Recursos para desarrollar la discriminación auditiva y la apreciación sonora</p>
+            
+            <div class="resources-grid" id="resources-oido">
+                <!-- Recursos predefinidos -->
+                <article class="resource-card" data-section="oido">
+                    <div class="resource-header">
+                        <h3>Botellas Sonoras Musicales</h3>
+                        <span class="resource-section-badge">Oído</span>
+                    </div>
+                    <div class="resource-content">
+                        <p class="resource-description">Botellas con diferentes materiales que producen sonidos únicos para desarrollar la discriminación auditiva.</p>
+                        
+                        <div class="resource-details">
+                            <h4>Materiales Necesarios:</h4>
+                            <ul>
+                                <li>Botellas plásticas idénticas (6-8 unidades)</li>
+                                <li>Arroz, lentejas, piedras pequeñas</li>
+                                <li>Frijoles, semillas, arena gruesa</li>
+                                <li>Cinta adhesiva colorida</li>
+                                <li>Pintura para decorar (opcional)</li>
+                            </ul>
+                            
+                            <h4>Instrucciones:</h4>
+                            <ol>
+                                <li>Llenar cada botella con un material diferente</li>
+                                <li>Asegurar las tapas firmemente</li>
+                                <li>Reforzar con cinta adhesiva para seguridad</li>
+                                <li>Decorar las botellas (opcional)</li>
+                                <li>Crear pares de botellas con sonidos similares</li>
+                            </ol>
+                            
+                            <h4>Actividades Sugeridas:</h4>
+                            <ul>
+                                <li>Emparejar botellas por sonido</li>
+                                <li>Identificar sonidos con los ojos cerrados</li>
+                                <li>Crear secuencias sonoras</li>
+                                <li>Juegos de memoria auditiva</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN SENTIDO DEL OLFATO -->
+        <section id="olfato" class="resource-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/perfume.png" alt="Olfato" class="icon">Sentido del Olfato</h2>
+            <p class="section-description">Recursos para estimular el sentido del olfato y la memoria aromática</p>
+            
+            <div class="resources-grid" id="resources-olfato">
+                <!-- Recursos predefinidos -->
+                <article class="resource-card" data-section="olfato">
+                    <div class="resource-header">
+                        <h3>Botellas Aromáticas con Especias</h3>
+                        <span class="resource-section-badge">Olfato</span>
+                    </div>
+                    <div class="resource-content">
+                        <p class="resource-description">Frascos con diferentes especias y hierbas para estimular el olfato y desarrollar la discriminación aromática.</p>
+                        
+                        <div class="resource-details">
+                            <h4>Materiales Necesarios:</h4>
+                            <ul>
+                                <li>Frascos pequeños con tapa perforada</li>
+                                <li>Canela en rama y molida</li>
+                                <li>Clavos de olor enteros</li>
+                                <li>Romero fresco o seco</li>
+                                <li>Lavanda seca</li>
+                                <li>Cáscaras de naranja o limón secas</li>
+                                <li>Café en grano</li>
+                            </ul>
+                            
+                            <h4>Instrucciones:</h4>
+                            <ol>
+                                <li>Preparar los materiales aromáticos</li>
+                                <li>Llenar cada frasco con un aroma diferente</li>
+                                <li>Cerciorarse que las tapas estén perforadas</li>
+                                <li>Etiquetar cada frasco con el nombre del aroma</li>
+                                <li>Almacenar en lugar seco y fresco</li>
+                            </ol>
+                            
+                            <h4>Actividades Sugeridas:</h4>
+                            <ul>
+                                <li>Identificar aromas con los ojos cerrados</li>
+                                <li>Emparejar frascos por aroma</li>
+                                <li>Asociar aromas con recuerdos o emociones</li>
+                                <li>Crear historias basadas en aromas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Navegando Juntos. Banco de Recursos Sensoriales.</p>
+        </div>
+    </footer>
+
+    <script src="banco-recursos.js"></script>
+</body>
+</html>

@@ -1,0 +1,754 @@
+
+body {
+  font-family: 'Comic Neue', cursive;
+  margin: 0;
+  background-color: #e0f7fa; /* Fondo celeste suave */
+  color: #333;
+   text-transform: uppercase;
+   font-size: 20px;
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #80deea;
+  color: #004d40;
+}
+header h1 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 4rem;
+}
+header p {
+  font-size: 2rem;
+}
+
+/* -------- MENÚ --------- */
+nav {
+  background: #4dd0e1;
+  padding: 15px 0;
+}
+
+/* lista horizontal */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: white;
+  padding: 6px 4px; /* espacio vertical para que el subrayado no tape texto */
+  position: relative;      
+  display: inline-block;    
+  transition: color 0.2s;
+}
+
+/* color al pasar el mouse */
+nav a:hover {
+  color: #fff8c4; 
+}
+
+/* línea animada */
+nav a::after {
+  content: "";               /* importante */
+  position: absolute;        /* posicionamiento respecto al nav a */
+  left: 0;
+  bottom: -6px;              /* espacio debajo del texto */
+  height: 4px;               /* grosor de la línea */
+  width: 0;                  /* inicia en 0 */
+  background: #ff9f1c;       /* color amarillo/naranja */
+  border-radius: 2px;
+  transition: width 0.28s ease;
+}
+
+/* al hover se expande */
+nav a:hover::after,
+nav a:focus::after {
+  width: 100%;
+}
+
+/* estado táctil / pulsado */
+nav a:active {
+  background-color: rgba(0,0,0,0.08);
+  border-radius: 6px;
+}
+
+
+
+/* ------- CARRUSEL -------- */
+.carrusel h2 a {
+  text-decoration: none;
+  border-bottom: none;
+  color: #004d40; /* o el color morado que uses */
+}
+
+.carrusel h2 a:hover {
+  color: #004d40; /* tono más claro o más oscuro */
+  text-shadow: 0 0 6px rgba(0, 77, 64);
+}
+
+.carrusel {
+  text-align: center;
+  padding: 40px 20px;
+}
+.carrusel h2 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.carrusel-contenedor {
+  position: relative;
+  width: 90%;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  
+  background-color: transparent; /* Fondo transparente para que no se vea la "caja" */
+}
+
+.carrusel-item {
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 450px; /* Igualamos la altura al de la imagen */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* Contenido alineado abajo */
+  align-items: center;
+  padding: 30px 20px; /* Espacio interno para que el texto no toque los bordes */
+  box-sizing: border-box;
+}
+
+.carrusel-item.active {
+  opacity: 1;
+  position: relative;
+}
+
+.carrusel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1; /* La imagen queda detrás del texto y botón */
+}
+
+.carrusel h3 {
+  margin: 0 0 15px 0;
+  font-size: 1.8rem;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.65);
+  padding: 10px 20px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 90%;
+  word-wrap: break-word;
+  z-index: 1;
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #006064;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 1;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #004d40;
+}
+
+
+/* Flechas del carrusel */
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2.5rem;
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  z-index: 10;
+  margin-top: 300px;
+}
+
+.prev:hover,
+.next:hover {
+  background: rgba(0, 0, 0, 0.7);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.prev {
+  left: 15px;
+}
+
+.next {
+  right: 15px;
+}
+
+
+
+
+/* --------- Secciones generales TARJETAS (versión mejorada) --------- */
+.seccion {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to bottom right, #f3eb83 , #fb8b8b);
+  border-radius: 30px;
+  max-width: 1200px;
+  margin: 60px auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.seccion  h2 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #004d40;;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.seccion h2 a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.seccion h2 a:hover {
+  color: #004d40;;
+  text-shadow: 0 0 8px #004d40;
+}
+
+
+.Normas{
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to bottom right, #b2f2bb, #a5d8ff);
+  border-radius: 30px;
+  max-width: 1200px;
+  margin: 60px auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.Normas  h2 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #004d40;;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.Normas h2 a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.Normas h2 a:hover {
+  color: #004d40;;
+  text-shadow: 0 0 8px #004d40;
+}
+ 
+
+
+/* -------- Tarjetas -------- */
+.tarjetas {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.tarjeta {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  width: 260px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Efecto hover: tarjeta flota */
+.tarjeta:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Imagen */
+.tarjeta img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.5s ease;
+}
+
+.tarjeta:hover img {
+  transform: scale(1.08);
+}
+
+/* Título y texto */
+.tarjeta h4 {
+  margin-top: 15px;
+  font-size: 1.3rem;
+  color: #004d40;;
+  font-weight: bold;
+}
+
+.tarjeta p {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 8px;
+}
+
+
+/*Ajuste solo para la imagen ancha del apartado "VALORES" */
+.tarjeta-grande img {
+  width: 100%;
+  height: auto;          /* mantiene proporción */
+  max-height: 350px;     /* límite opcional de alto */
+  object-fit: contain;   /* muestra toda la imagen sin recortarla */
+  display: block;
+  margin: 0 auto;
+  border-radius: 20px;
+  background-color: white; /* evita que se note fondo si hay bordes blancos */
+}
+
+.tarjeta-grande img {
+  width: 95%;           /* ocupa más del ancho */
+  height: auto;         /* mantiene proporción natural */
+  max-height: 420px;    /* más alta (podés subirlo a 450px si querés aún más grande) */
+  object-fit: contain;  /* se ve completa sin recorte */
+  display: block;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+
+
+
+
+
+
+/* -------- Pequeño efecto decorativo -------- */
+.tarjeta::before {
+  content: "";
+  position: absolute;
+  top: -60%;
+  left: -60%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+  transform: rotate(25deg);
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.tarjeta:hover::before {
+  opacity: 1;
+}
+
+
+
+/* Media query para pantallas medianas (tablets) */
+@media (max-width: 1024px) {
+    .text {
+        font-size: 8vw; /* Aumenta el tamaño en pantallas medianas */
+    }
+}
+
+/* Media query para pantallas pequeñas (smartphones) */
+
+/* Media query para pantallas pequeñas (smartphones) */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;   /* De fila → lista vertical */
+    align-items: center;
+    gap: 15px;
+    padding: 10px 0;          /* Padding vertical para separar del encabezado */
+  }
+
+  nav a {
+    font-size: 1.3rem;        /* Letras más grandes pero no exageradas */
+    display: block;
+    padding: 10px 20px;       /* Padding horizontal para que no quede pegado al borde */
+    text-align: center;       /* Centra el texto */
+  }
+
+  /* Elimina el subrayado animado en móviles para simplificar */
+  nav a::after {
+    content: none;
+  }
+}
+
+
+/* Media query para pantallas muy pequeñas (dispositivos muy pequeños) */
+@media (max-width: 480px) {
+    .text {
+        font-size: 12vw; /* Tamaño más grande en pantallas muy pequeñas */
+    }
+}
+
+
+/* ------- Tarjetas de 2 filas ---------*/
+
+/* Tablets (pantallas hasta 1024px) */
+@media (max-width: 1024px) {
+  #cortesia .tarjetas {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+}
+
+/* Smartphones (pantallas hasta 768px) */
+@media (max-width: 768px) {
+  #cortesia .tarjetas {
+    grid-template-columns: repeat(2, 1fr); /* Dos por fila */
+    gap: 15px;
+    padding: 10px;
+  }
+
+  #cortesia .tarjeta img {
+    max-width: 130px;
+  }
+
+  #cortesia .tarjeta h4 {
+    font-size: 16px;
+  }
+
+  #cortesia .tarjeta p {
+    font-size: 13px;
+  }
+ 
+}
+
+/* Celulares muy pequeños (menos de 480px) */
+@media (max-width: 480px) {
+  #cortesia .tarjetas {
+    grid-template-columns: 1fr; /* Una por fila */
+    gap: 12px;
+  }
+
+  #cortesia .tarjeta img {
+    max-width: 120px;
+  }
+
+  #cortesia .tarjeta h4 {
+    font-size: 15px;
+  }
+
+  #cortesia .tarjeta p {
+    font-size: 12px;
+  }
+}
+
+/* 🔹 Ajuste para que las imágenes no se corten ni se vean grandes */
+@media (max-width: 768px) {
+  #cortesia .tarjeta img {
+    width: 100%;
+    height: auto;
+    max-width: 150px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  #cortesia .tarjeta img {
+    max-width: 130px;
+  }
+}
+@media (max-width: 480px) {
+  #cortesia .tarjeta img {
+    max-width: 130px;
+  }
+}
+
+
+/* Responsive */
+@media (max-width: 740px) {
+  header h1 {
+    font-size: 2rem;
+  }
+}
+
+
+/* --- RESPONSIVO PARA LAS FLECHAS DEL CARRUSEL --- */
+@media (max-width: 768px) {
+  .prev,
+  .next {
+    top: 50%;
+    transform: translateY(-50%);
+    margin-top: 750px; /* Elimina el margen fijo */
+  }
+}
+
+/* Footer */
+footer { 
+  color: #004d40;
+  text-align: center;
+  padding: 15px;
+}
+
+
+/* ------------ Sección Padres y Maestros ----------- */
+.padres-maestros {
+  background: linear-gradient(180deg, #e0f7fa 0%, #0056b3 100%);
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  border: none; /* Quitamos líneas */
+  border-radius: 0; /* Fondo plano, sin borde redondeado */
+}
+
+.padres-maestros h2 {
+  font-size: 2.2rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.15);
+}
+
+.padres-maestros .intro {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #f0f0f0;
+  font-size: 1.1rem;
+}
+
+.contenedor-padres {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.recurso {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 25px;
+  width: 320px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recurso:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.recurso img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.recurso h3 {
+  font-size: 1.4rem;
+  color: #0056b3;
+  margin-bottom: 10px;
+}
+
+.recurso p {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.btn-prof {
+  background-color: #0056b3;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn-prof:hover {
+  background-color: #007bff;
+}
+
+/* ------- Quitar mayúsculas en la sección Padres y Maestros -------- */
+.padres-maestros,
+.padres-maestros h2,
+.padres-maestros h3,
+.padres-maestros p,
+.padres-maestros a {
+  text-transform: none;
+}
+
+
+
+/* -----------Seccion juegos --------- */
+.juegos-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to bottom, #dff7ff, #b3e5fc);
+  border-radius: 30px;
+  margin: 40px auto;
+  max-width: 1200px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.juegos-section h2 {
+  font-size: 2rem;
+  color: #0077b6;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.juegos-section p {
+  color: #555;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.burbujas-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.burbuja {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+
+/* Colores de cada burbuja */
+.juego1 { background: #ff8fab; }
+.juego2 { background: #a3c4f3; }
+.juego3 { background: #90ee90; }
+.juego4 { background: #ffd166; }
+
+/* Animación hover */
+.burbuja:hover {
+  transform: scale(1.2);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+
+
+
+
+
+/* ----------- Sección Canciones ----------- */
+.canciones-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to bottom, #ffe4f2, #f8bbd0);
+  border-radius: 30px;
+  margin: 40px auto;
+  max-width: 1200px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.canciones-section h2 {
+  font-size: 2rem;
+  color: #ad1457;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.canciones-section p {
+  color: #555;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.canciones-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.cancion-card {
+  width: 200px;
+  height: 180px;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  position: relative;
+}
+
+.cancion-card i {
+  font-size: 2rem;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* Colores personalizados */
+.cancion1 { background: #ff80ab; }
+.cancion2 { background: #ba68c8; }
+.cancion3 { background: #9575cd; }
+.cancion4 { background: #ce93d8; }
+
+/* Efecto hover musical */
+.cancion-card:hover {
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.cancion-card:hover i {
+  animation: flotar 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes flotar {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-8px); }
+}
+
+

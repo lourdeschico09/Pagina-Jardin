@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videoteca - Navegando Juntos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="videoteca.css">
+    <script src="videotecajs.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Navegando Juntos</h1>
+            <p class="subtitle">Videoteca: Recursos Audiovisuales para el Cuidado Inclusivo</p>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="#lenguaje-señas">Lenguaje de Señas</a>
+                <a href="#tecnicas-terapia">Técnicas de Terapia</a>
+                <a href="#testimonios">Testimonios</a>
+                <a href="#tutoriales">Tutoriales</a>
+                <a href="#agregar-video">Agregar Video</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- SECCIÓN LENGUAJE DE SEÑAS -->
+        <section id="lenguaje-señas" class="video-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/sign-language.png" alt="Lenguaje de señas" class="icon">Lenguaje de Señas</h2>
+            <p class="section-description">Videos educativos sobre Lenguaje de Señas Argentino (LSA) y comunicación inclusiva</p>
+            
+            <div class="videos-grid" id="videos-lenguaje-señas">
+                <!-- Videos se agregarán dinámicamente aquí -->
+             
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN TÉCNICAS DE TERAPIA -->
+        <section id="tecnicas-terapia" class="video-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/therapy.png" alt="Terapia" class="icon">Técnicas de Terapia</h2>
+            <p class="section-description">Ejercicios y técnicas terapéuticas para diferentes necesidades</p>
+            
+            <div class="videos-grid" id="videos-tecnicas-terapia">
+                <!-- Videos se agregarán dinámicamente aquí -->
+                
+            </div>
+        </section>
+
+        <!-- SECCIÓN TESTIMONIOS -->
+        <section id="testimonios" class="video-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/conference-call.png" alt="Testimonios" class="icon">Testimonios</h2>
+            <p class="section-description">Historias reales y experiencias de familias y profesionales</p>
+            
+            <div class="videos-grid" id="videos-testimonios">
+                <!-- Videos se agregarán dinámicamente aquí -->
+                
+            </div>
+        </section>
+
+        <!-- SECCIÓN TUTORIALES -->
+        <section id="tutoriales" class="video-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/learning.png" alt="Tutoriales" class="icon">Tutoriales</h2>
+            <p class="section-description">Guías paso a paso y tutoriales prácticos</p>
+            
+            <div class="videos-grid" id="videos-tutoriales">
+                <!-- Videos se agregarán dinámicamente aquí -->
+                
+                    
+            </div>
+        </section>
+
+
+        <!-- SECCIÓN AGREGAR VIDEO -->
+        <section id="agregar-video" class="video-section">
+            <h2><img src="https://img.icons8.com/ios-filled/50/000000/add-video.png" alt="Agregar video" class="icon">Agregar Nuevo Video</h2>
+            <div class="add-video-form">
+                <div class="form-group">
+                    <label for="video-url">URL de YouTube:</label>
+                    <input type="url" id="video-url" placeholder="https://www.youtube.com/watch?v=..." required>
+                </div>
+                <div class="form-group">
+                    <label for="video-title">Título del Video:</label>
+                    <input type="text" id="video-title" placeholder="Ej: Lenguaje de Señas - Saludos Básicos" required>
+                </div>
+                <div class="form-group">
+                    <label for="video-section">Sección:</label>
+                    <select id="video-section" required>
+                        <option value="">Selecciona una sección</option>
+                        <option value="lenguaje-señas">Lenguaje de Señas</option>
+                        <option value="tecnicas-terapia">Técnicas de Terapia</option>
+                        <option value="testimonios">Testimonios</option>
+                        <option value="tutoriales">Tutoriales</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="video-description">Descripción (opcional):</label>
+                    <textarea id="video-description" placeholder="Breve descripción del contenido del video..." rows="3"></textarea>
+                </div>
+                <button id="add-video-btn" class="cta-button">Agregar a la Videoteca</button>
+            </div>
+
+            <div class="admin-actions">
+        <button id="clear-all-videos" class="clear-button">
+            <img src="https://img.icons8.com/ios-filled/50/000000/delete.png" alt="Borrar" class="icon-small">
+            Borrar Todos los Videos
+        </button>
+        <p class="admin-warning">⚠️ Esta acción no se puede deshacer</p>
+    </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Navegando Juntos. Videoteca Comunitaria.</p>
+        </div>
+    </footer>
+
+    <script src="videoteca.js"></script>
+</body>
+</html>

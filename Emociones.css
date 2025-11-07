@@ -1,0 +1,229 @@
+
+body {
+  font-family: 'Comic Neue', cursive;
+  margin: 0;
+  background-color: #e0f7fa; /* Fondo celeste suave */
+  color: #333;
+   text-transform: uppercase;
+   font-size: 20px;
+   text-align: center;
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #80deea;
+  color: #004d40;
+}
+header h1 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 4rem;
+}
+header p {
+  font-size: 2rem;
+}
+
+/* ===== MENÚ  ===== */
+nav {
+  background: #4dd0e1;
+  padding: 15px 0;
+}
+
+/* lista horizontal */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+
+nav a {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: white;
+  padding: 6px 4px;         /* espacio vertical para que el subrayado no tape texto */
+  position: relative;      
+  display: inline-block;    
+  transition: color 0.2s;
+}
+
+/* color al pasar el mouse (opcional) */
+nav a:hover {
+  color: #fff8c4; 
+}
+
+/* línea animada */
+nav a::after {
+  content: "";               /* importante */
+  position: absolute;        /* posicionamiento respecto al nav a */
+  left: 0;
+  bottom: -6px;              /* espacio debajo del texto */
+  height: 4px;               /* grosor de la línea */
+  width: 0;                  /* inicia en 0 */
+  background: #ff9f1c;       /* color amarillo/naranja */
+  border-radius: 2px;
+  transition: width 0.28s ease;
+}
+
+/* al hover (o focus) se expande */
+nav a:hover::after,
+nav a:focus::after {
+  width: 100%;
+}
+
+/* estado táctil / pulsado */
+nav a:active {
+  background-color: rgba(0,0,0,0.08);
+  border-radius: 6px;
+}
+
+
+
+/* === ESTILO EXCLUSIVO PARA LA SECCIÓN DE EMOCIONES === */
+.seccion .tarjetas {
+  display: flex;
+  flex-direction: column; /*tarjetas una debajo de otra */
+  align-items: center;    /*centradas */
+  gap: 50px;              /* spacio entre tarjetas */
+}
+
+.seccion .tarjeta {
+  width: 80%;
+  max-width: 700px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.seccion .tarjeta:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.25);
+}
+
+.seccion .tarjeta img {
+ width: 100%;
+  height: 350px;             /*un poco menos alta */
+  object-fit: contain;       /*muestra la imagen completa sin recortar */
+
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.seccion .tarjeta img:hover {
+  transform: scale(1.08);
+}
+
+.seccion .tarjeta h4 {
+  font-size: 1.8rem;
+  color: #006064;
+}
+
+.seccion .tarjeta p {
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+/* Defino el color a cada tarjeta */
+.tarjeta.Felicidad .Imagen {
+  background-color:  #f3eb83 
+}
+
+ .tarjeta.Tristeza .Imagen {
+  background-color:   #b4d3eb ; 
+}
+
+.tarjeta.Enojo .Imagen{
+  background-color:  #fb8b8b; 
+}
+
+.tarjeta.Aburrido .Imagen{
+  background-color: #ababab ; 
+}
+
+.tarjeta.Miedo .Imagen {
+  background-color:  #b398b6 ; 
+}
+
+
+
+
+
+/* Media query para pantallas medianas (tablets) */
+@media (max-width: 1024px) {
+    .text {
+        font-size: 8vw; /* Aumenta el tamaño en pantallas medianas */
+    }
+}
+
+/* Media query para pantallas pequeñas (smartphones) */
+
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;   /* 🔹 de fila → lista vertical */
+    align-items: center;
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 1.5rem;        /* 🔹 letras más grandes */
+    display: block;
+    padding: 10px 0;
+  }
+   .text {
+        font-size: 10vw; /* Ajuste adicional en smartphones */
+    }
+
+}
+
+
+/* Responsive */
+@media (max-width: 740px) {
+  header h1 {
+    font-size: 2rem;
+  }
+}
+
+
+
+/* Media query para pantallas muy pequeñas (dispositivos muy pequeños) */
+@media (max-width: 480px) {
+    .text {
+        font-size: 12vw; /* Tamaño más grande en pantallas muy pequeñas */
+    }
+}
+
+
+
+
+.seccion  h2 {
+  font-family: 'Fredoka One', cursive;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #004d40;;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.seccion h2:hover {
+  color: #004d40;;
+  text-shadow: 0 0 8px #004d40;
+}
+
+
+
+/* Footer */
+footer {
+  background: #004d40;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+
+
+
+

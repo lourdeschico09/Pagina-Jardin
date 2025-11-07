@@ -1,0 +1,280 @@
+/* --- Fondo general --- */
+body {
+  font-family: 'Comic Neue', cursive;
+  margin: 0;
+  background-color: #e0f7fa; /* Fondo celeste suave */
+  color: #333;
+   text-transform: uppercase;
+   font-size: 20px;
+   text-align: center;
+}
+
+.encabezado {
+  width: 100%;
+  padding: 20px;
+  background: #80deea; /* <-- Fondo celeste */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.encabezado h1 {
+  margin: 0;
+  font-family: 'Fredoka One', cursive; /* <-- Fuente para el título */
+  font-size: 2.5rem;
+  color: #004d40; /* <-- Color verde oscuro */
+}
+
+
+/* --- Botón "Volver" --- */
+.btn-volver {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: #006064; /* <-- Color verde oscuro */
+  color: white;
+  transition: 0.2s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  margin-left: auto;
+  white-space: nowrap;
+  min-width: 100px;
+  gap: 8px;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+  font-family: 'Comic Neue', cursive; /* <-- Misma fuente que el cuerpo */
+}
+
+.btn-volver:hover {
+  background-color: #004d40; /* <-- Hover más oscuro */
+}
+
+/* --- Botones de navegación --- */
+.nav-btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: #006064; /* <-- Color verde oscuro */
+  color: white;
+  margin: 0 8px;
+  transition: 0.2s;
+  font-family: 'Comic Neue', cursive; /* <-- Misma fuente que el cuerpo */
+}
+
+.nav-btn:hover {
+  background-color: #004d40; /* <-- Hover más oscuro */
+}
+
+/* --- Botones de audio --- */
+#btnPlayAudio {
+  background-color: #a8c3a0; /* verde musgo suave */
+}
+
+#btnPlayAudio:hover {
+  background-color: #96b08e;
+}
+
+#btnPauseAudio {
+  background-color: #d7a9a0; /* terracota rosada suave */
+}
+
+#btnPauseAudio:hover {
+  background-color: #c5948a;
+}
+/* --- Botones de audio: colores pastel vibrantes --- */
+#btnPlayAudio {
+  background-color: #81c784; /* verde pastel brillante */
+}
+
+#btnPlayAudio:hover {
+  background-color: #66bb6a;
+}
+
+#btnPauseAudio {
+  background-color: #e57373; /* rojo pastel suave */
+}
+
+#btnPauseAudio:hover {
+  background-color: #ef5350;
+}
+
+.libro-container {
+  position: relative;
+  width: min(650px, 95vw);
+  height: min(500px, 85vh);
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  margin-left: auto; 
+  margin-right: 20px; 
+  margin-top: 30px; /* 🔹 AÑADE ESTA LÍNEA */
+}
+.book {
+  width: 100%;
+  height: 100%;
+  perspective: 2000px;
+  position: relative;
+}
+
+.page {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  transform-style: preserve-3d;
+  transition: transform 1s;
+  border-radius: 5px;
+  background-color: white;
+}
+
+.page img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.botones {
+  margin-top: 20px;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff1145a2;
+  color: white;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background-color:  #ff1145c2;
+}
+
+.sheet {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 1s cubic-bezier(0.645, 0.045, 0.355, 1);
+  transform-origin: left center;
+  background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPgo8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMCAwIEwxMDAgMTAwTTAgMTAwIEwxMDAgMHMiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjA1KSIgc3Ryb2tlLXdpZHRoPSIxIi8+Cjwvc3ZnPg==') repeat;
+}
+
+.sheet-front,
+.sheet-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background-color: #fdfdfd;
+  background-image: linear-gradient(45deg, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 50%);
+  box-shadow: inset 0 0 12px rgba(0,0,0,0.03), 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.sheet-front {
+  transform: rotateY(0deg);
+  z-index: 2;
+}
+
+.sheet-back {
+  transform: rotateY(180deg);
+  z-index: 1;
+}
+
+.sheet:not(:first-child) {
+  margin-left: -10px;
+}
+
+.sheet:hover {
+  transform: rotateY(-5deg);
+  transition: transform 0.3s ease;
+}
+
+@media (max-width: 700px) {
+  .libro-container {
+    width: 95vw !important;
+    height: calc(80vh - 60px) !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    overflow: hidden;
+  }
+
+  .book {
+    width: 100% !important;
+    height: 100% !important;
+    perspective: 1000px !important;
+  }
+
+  .sheet-front,
+  .sheet-back {
+    width: 100% !important;
+    height: 100% !important;
+    transform: none !important;
+    box-shadow: inset 0 0 6px rgba(0,0,0,0.02), 0 3px 8px rgba(0,0,0,0.06);
+  }
+
+  .sheet img {
+    max-width: 95% !important;
+    max-height: 95% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+  }
+
+  .encabezado h1 {
+    font-size: 1.3rem !important;
+  }
+
+  .btn-volver {
+    padding: 4px 10px !important;
+    font-size: 0.85rem !important;
+  }
+
+  .botones {
+    margin-top: 10px !important;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .btn-volver {
+    font-size: 1rem;
+    padding: 8px 28px;
+    min-width: 110px;
+    letter-spacing: 0.8px;
+  }
+
+  .nav-btn {
+    padding: 7px 14px !important;
+    font-size: 0.9rem !important;
+    min-width: 100px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

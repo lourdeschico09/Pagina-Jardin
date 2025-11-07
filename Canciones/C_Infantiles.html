@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canciones Tranquilas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Fredoka+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+
+
+ <!-- Encabezado -->
+  <header>
+    <h1>¡Aprendiendo Juntos!</h1>
+    <p>Aprende y juega mientras exploras cuentos y emociones.</p>
+  </header>
+
+  <!-- Menú -->
+  <nav>
+    <ul>
+      <li><a href="../index.html">INICIO</a></li>
+      <li><a href="../Cuentos.html">CUENTOS</a></li>
+      <li><a href="../Emociones.html">EMOCIONES</a></li>
+      <li><a href="../Normas.html">NORMAS DE CONVIVENCIA</a></li>
+       <li><a href="../Juegos_Multiples.html">JUEGOS</a></li>
+      <li><a href="Canciones.html">CANCIONES</a></li>
+    </ul>
+  </nav>
+
+
+
+  <h1>Canciones Infantiles</h1>
+  <div class="galeria">
+    <div class="tarjeta" onclick="playSong('cancion4')">
+      <img src="pinpon.jpg" alt="Canción 4" />
+      <p>Pin Pon</p>
+      <audio id="cancion4" src="pinpon.mpeg"></audio>
+    </div>
+
+    <div class="tarjeta" onclick="playSong('cancion5')">
+      <img src="sapo.jpg" alt="Canción 5" />
+      <p>El sapo no se lava el pie</p>
+      <audio id="cancion5" src="sapo.mpeg"></audio>
+    </div>
+
+    <div class="tarjeta" onclick="playSong('cancion6')">
+      <img src="arroz.jpg" alt="Canción 6" />
+      <p>Arroz con leche</p>
+      <audio id="cancion6" src="arroz.mpeg"></audio>
+    </div>
+  </div>
+
+  <div class="galeria">
+    <div class="tarjeta" onclick="playSong('cancion7')">
+      <img src="rana.jpg" alt="Canción 7" />
+      <p>Cucú, cucú, cantaba la rana</p>
+      <audio id="cancion7" src="rana.mpeg"></audio>
+    </div>
+
+    <div class="tarjeta" onclick="playSong('cancion8')">
+      <img src="cucaracha.jpg" alt="Canción 8" />
+      <p>La cucaracha</p>
+      <audio id="cancion8" src="cucaracha.mpeg"></audio>
+    </div>
+
+    <div class="tarjeta" onclick="playSong('cancion9')">
+      <img src="elefante.jpg" alt="Canción 9" />
+      <p>Un elefante se balanceaba</p>
+      <audio id="cancion9" src="elefante.mpeg"></audio>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
